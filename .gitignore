@@ -1,2 +1,28 @@
 .soc 
 
+ Verilator installation & build artifacts
+verilator/
+obj_dir/
+# Cocotb & simulation outputs
+sim_build/
+results.xml
+*.vcd
+*.fst
+*.vvp
+__pycache__/
+*.py[cod]
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/

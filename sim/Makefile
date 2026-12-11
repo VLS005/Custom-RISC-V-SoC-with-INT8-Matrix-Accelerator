@@ -15,4 +15,7 @@ TOPLEVEL = soc_top
 # 5. module set (name of python file containing test script)
 MODULE = test_soc_top 
 
+# 6. Enable waveform tracing in Verilator
+EXTRA_ARGS += --trace --trace-fst --trace-structs
+
 include $(shell cocotb-config --makefiles)/Makefile.sim
