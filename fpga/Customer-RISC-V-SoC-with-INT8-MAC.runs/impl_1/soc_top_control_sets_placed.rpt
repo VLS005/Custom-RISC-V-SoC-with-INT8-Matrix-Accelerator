@@ -1,0 +1,96 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Thu Dec 10 17:42:02 2026
+| Host         : VSNRLS23 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file soc_top_control_sets_placed.rpt
+| Design       : soc_top
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    18 |
+|    Minimum number of control sets                        |    18 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    45 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    18 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     3 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    12 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              96 |           56 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              74 |           23 |
+| Yes          | No                    | No                     |             204 |           85 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             181 |           48 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+------------------------------------------+------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |               Enable Signal              |       Set/Reset Signal       | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+------------------------------------------+------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | core/mem_wstrb[3]_i_2_n_0                | core/mem_wstrb[3]_i_1_n_0    |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | core/is_lui_auipc_jal_jalr_addi_add_sub0 | core/instr_lhu_i_1_n_0       |                2 |              5 |         2.50 |
+|  clk_IBUF_BUFG | core/latched_rd[4]_i_2_n_0               | core/latched_rd[4]_i_1_n_0   |                2 |              5 |         2.50 |
+|  clk_IBUF_BUFG | core/cpu_state[7]_i_2_n_0                | core/cpu_state[7]_i_1_n_0    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | core/mem_addr[10]_i_1_n_0                |                              |                5 |              9 |         1.80 |
+|  clk_IBUF_BUFG | core/is_lui_auipc_jal_jalr_addi_add_sub0 | core/decoded_imm[30]_i_1_n_0 |                2 |             11 |         5.50 |
+|  clk_IBUF_BUFG | core/mem_xfer                            |                              |                6 |             22 |         3.67 |
+|  clk_IBUF_BUFG | core/is_lui_auipc_jal_jalr_addi_add_sub0 | core/p_0_in                  |                6 |             23 |         3.83 |
+|  clk_IBUF_BUFG | core/mem_wdata[31]_i_1_n_0               |                              |                9 |             32 |         3.56 |
+|  clk_IBUF_BUFG | core/reg_op1[31]_i_1_n_0                 |                              |               22 |             32 |         1.45 |
+|  clk_IBUF_BUFG | core/reg_op2[31]_i_1_n_0                 |                              |               11 |             32 |         2.91 |
+|  clk_IBUF_BUFG | core/is_lui_auipc_jal_jalr_addi_add_sub0 |                              |               14 |             34 |         2.43 |
+|  clk_IBUF_BUFG | core/instr_lui0                          |                              |               18 |             43 |         2.39 |
+|  clk_IBUF_BUFG | core/cpu_state_reg_n_0_[6]               | core/p_0_in                  |               16 |             62 |         3.88 |
+|  clk_IBUF_BUFG | core/count_instr[0]                      | core/p_0_in                  |               16 |             64 |         4.00 |
+|  clk_IBUF_BUFG |                                          | core/p_0_in                  |               23 |             74 |         3.22 |
+|  clk_IBUF_BUFG | core/cpuregs_reg_r1_0_31_0_5_i_1_n_0     |                              |               11 |             88 |         8.00 |
+|  clk_IBUF_BUFG |                                          |                              |               56 |             96 |         1.71 |
++----------------+------------------------------------------+------------------------------+------------------+----------------+--------------+
+
+
