@@ -57,7 +57,7 @@ A synthesizable System-on-Chip (SoC) targeting Xilinx Artix-7 FPGA Nexys-A7, int
 ## Development Milestones
 
 * [x] Top-level SoC architecture specification and AXI bus mapping.
-* [ ] **Phase 1:** PicoRV32 integration, basic BRAM controller, and `cocotb` instruction execution tests.
+* [x] **Phase 1:** PicoRV32 integration, basic BRAM controller, and `cocotb` instruction execution tests.
 
 
 * [ ] **Phase 2:** AXI4-Lite interconnect implementation, address decoder verification, and UART peripheral bring-up.

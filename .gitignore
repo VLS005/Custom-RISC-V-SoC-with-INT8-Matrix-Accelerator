@@ -1,6 +1,6 @@
 .soc 
 
- Verilator installation & build artifacts
+Verilator installation & build artifacts
 verilator/
 obj_dir/
 # Cocotb & simulation outputs
